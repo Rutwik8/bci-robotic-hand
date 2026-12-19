@@ -81,7 +81,4 @@ Proof-of-concept delivered and demonstrated. Natural next steps: smoother multi-
 
 ## 📷 Media
 
-_Add photos of the 3D-printed hand, the wiring/electronics, and a short demo clip here — they make this project land much harder with a reader._
 
-<!-- ![Robotic hand](media/hand.jpg) -->
-<!-- ![Electronics](media/wiring.jpg) -->
